@@ -143,7 +143,7 @@ A local-first **RAG application** for analysing financial reports with semantic 
   </a>
 </p>
 
-**Engineering highlights:** PDF ingestion, overlapping chunks, 768-dimensional embeddings, Qdrant vector search, Ollama models, cited answers, Pydantic validation, Python `Decimal` calculations, Docker persistence, health monitoring, and automated tests.
+**Engineering highlights:** PDF ingestion, overlapping chunks, 768-dimensional embeddings, Qdrant vector search, Ollama models, cited answers, Pydantic validation, Python `Decimal`  calculations, Docker persistence, health monitoring, and automated tests.
 
 **Stack:** `Python` `FastAPI` `React` `Vite` `Ollama` `Qdrant` `Docker` `Pydantic` `PyPDF` `Pytest`
 
