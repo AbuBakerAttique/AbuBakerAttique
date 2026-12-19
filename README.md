@@ -135,6 +135,11 @@ A social habit-staking protocol: *"Feed the flame every day or get burned."* Use
   <img src="https://img.shields.io/badge/Tests-Pytest-0A9EDC?style=flat-square" />
 </p>
 
+
+https://github.com/user-attachments/assets/1a1266de-6107-496b-b101-d05c58c7c0ca
+
+
+
 A voice assistant that runs entirely on a MacBook: it listens, answers aloud, uses tools, searches documents, remembers facts, and stops when interrupted. It asks for approval before any action that changes something.
 
 <p align="center">
