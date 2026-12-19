@@ -125,6 +125,32 @@ A social habit-staking protocol: *"Feed the flame every day or get burned."* Use
 <!-- ===== FEATURED PROJECTS ===== -->
 ## 🚀 Featured Projects
 
+### 🎙️ [Real-Time Agentic Voice Assistant](https://github.com/AbuBakerAttique/real-time-agentic-voice-assistant) · Fully Local Speech AI
+
+<p>
+  <img src="https://img.shields.io/badge/100%25_Local-No_Cloud-0B3B60?style=flat-square" />
+  <img src="https://img.shields.io/badge/Fine--Tuning-QLoRA-0A66C2?style=flat-square" />
+  <img src="https://img.shields.io/badge/LLM-Qwen3--4B-30363D?style=flat-square" />
+  <img src="https://img.shields.io/badge/Tool_Use-80.6%25_→_89.4%25-16835A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Tests-Pytest-0A9EDC?style=flat-square" />
+</p>
+
+A voice assistant that runs entirely on a MacBook: it listens, answers aloud, uses tools, searches documents, remembers facts, and stops when interrupted. It asks for approval before any action that changes something.
+
+<p align="center">
+  <a href="https://github.com/AbuBakerAttique/real-time-agentic-voice-assistant">
+    <img width="90%" src="https://raw.githubusercontent.com/AbuBakerAttique/real-time-agentic-voice-assistant/main/docs/images/demo.gif" alt="Voice assistant demo: it calculates, answers from a document, asks before saving a note, and stops when interrupted" />
+  </a>
+</p>
+
+**Results:** QLoRA fine-tuning on the same laptop raised correct tool use from **80.6% to 89.4%** on 160 new questions · Answers usually start about **1.5 s** after you stop speaking · Stops within about **0.2 s** when interrupted
+
+**Engineering highlights:** custom asyncio voice pipeline over WebSockets, voice activity detection, LangGraph agent, MCP tools, document RAG, long-term memory, Docker test sandbox, and a frozen test set. The evaluation also measures what fine-tuning made worse (more needless tool calls), so the original model remains the default.
+
+**Stack:** `Python` `MLX` `Qwen3-4B` `QLoRA` `Parakeet` `Kokoro` `LangGraph` `MCP` `Qdrant` `SQLite` `WebSockets` `Docker` `Pytest`
+
+---
+
 ### 📊 [FinMind AI](https://github.com/AbuBakerAttique/FinMind-AI) · Private Financial Document Intelligence
 
 <p>
